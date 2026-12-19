@@ -1,8 +1,8 @@
 # Kitchen Perfumery — Inspired by Black Opium
 
-![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
-![Python](https://img.shields.io/badge/python-3.x-green)
-![Batch](https://img.shields.io/badge/batch-10g%20%2F%2015%25-purple)
+[![make.fun · u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+[![rank](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/dxiao0438-prog/perfume-recipe-20261219/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+[![reward](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/dxiao0438-prog/perfume-recipe-20261219/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
 
 A DIY perfume recipe inspired by Black Opium: a 10g small batch at
 15% fragrance load (1.50g fragrance oils + 8.50g perfumer's alcohol),
