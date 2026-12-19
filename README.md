@@ -1,12 +1,23 @@
-# Kitchen Perfumery: Inspired-by Black Opium
+# Kitchen Perfumery — Inspired by Black Opium
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![python](https://img.shields.io/badge/python-3.x-green)
-![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
+![Python](https://img.shields.io/badge/python-3.x-green)
+![Batch](https://img.shields.io/badge/batch-10g%20%2F%2015%25-purple)
 
-A 10g DIY perfume recipe (15% fragrance oil) inspired by the Black Opium
-scent profile: bergamot/pink pepper/pear top, coffee/jasmine/orange blossom
-heart, vanilla/patchouli/cedarwood base.
+A DIY perfume recipe inspired by Black Opium: a 10g small batch at
+15% fragrance load (1.50g fragrance oils + 8.50g perfumer's alcohol),
+with full top / heart / base note breakdown in grams, mixing order
+(base → heart → top, least volatile first), 14-day maceration plus
+2-day rest, and patch-test safety notes. The recipe text is 682
+characters, within the 1000-character limit.
 
-Run `python3 main.py`; it writes the full recipe (grams, mixing steps,
-14-day maceration + 2-day rest, 24h patch-test note) to `/output/entry.txt`.
+## Run
+
+```bash
+python3 main.py
+```
+
+Writes the recipe to `/output/entry.txt` (creating `/output` if
+needed) and runs built-in assertions verifying the gram totals
+(1.50g + 8.50g = 10.00g), the 15% fragrance load, the character
+limit, and that every ingredient and step appears in the text.
