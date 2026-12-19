@@ -1,7 +1,12 @@
-# Kitchen Perfumery: Black Opium-Inspired Recipe
+# Kitchen Perfumery: Inspired-by Black Opium
 
-[![Kitchen Perfumery](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
-[![Rank](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/dxiao0438-prog/perfume-recipe-20261219/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
-[![Reward](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/dxiao0438-prog/perfume-recipe-20261219/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
+![python](https://img.shields.io/badge/python-3.x-green)
+![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
-A beginner 10 g DIY perfume recipe inspired by Black Opium's coffee-vanilla profile. Run `python3 main.py` to write the recipe to `/output/entry.txt`.
+A 10g DIY perfume recipe (15% fragrance oil) inspired by the Black Opium
+scent profile: bergamot/pink pepper/pear top, coffee/jasmine/orange blossom
+heart, vanilla/patchouli/cedarwood base.
+
+Run `python3 main.py`; it writes the full recipe (grams, mixing steps,
+14-day maceration + 2-day rest, 24h patch-test note) to `/output/entry.txt`.
